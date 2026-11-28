@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unit 3A: My Week Review</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--tx:#1b2a3a;--mu:#5b6b7b;--pr:#1565c0;--ok:#2e7d32;--no:#c62828;--hl:#e3f2e1;--bd:#cfd9e4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10171f;--card:#1a232d;--tx:#e8eef4;--mu:#9fb0c0;--pr:#64b5f6;--ok:#81c784;--no:#ef9a9a;--hl:#23392a;--bd:#33414f}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--tx);line-height:1.45}
+#w{max-width:760px;margin:0 auto;padding:14px}
+.bar{height:8px;background:var(--bd);border-radius:6px;overflow:hidden;margin-bottom:12px}.bar div{height:100%;background:var(--pr);width:0;transition:width .3s}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:12px}
+h1,h2{margin:.2em 0 .5em;color:var(--pr)}h3{margin:.8em 0 .3em}
+.es{display:block;color:var(--mu);font-style:italic;font-size:.93em}
+button{font:inherit;cursor:pointer;border:1px solid var(--pr);background:var(--card);color:var(--pr);border-radius:10px;padding:8px 14px}
+button.p{background:var(--pr);color:#fff}button.s{padding:2px 9px;margin-right:6px;border-radius:20px}
+button:disabled{opacity:.7;cursor:default}
+input,textarea{font:inherit;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);width:100%}
+input.f{width:210px;max-width:100%}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.v{text-align:center;border:1px solid var(--bd);border-radius:12px;padding:10px}.v .e{font-size:42px}
+.l{padding:7px 0;border-bottom:1px dashed var(--bd)}
+.bx{background:var(--hl);border-radius:10px;padding:10px 12px;margin:8px 0}
+.tb{width:100%;border-collapse:collapse}.tb td,.tb th{border:1px solid var(--bd);padding:6px 8px;text-align:left}
+.q{padding:10px 0;border-bottom:1px solid var(--bd)}.o{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.o button{font-size:.95em}.ok{background:var(--ok)!important;color:#fff!important;border-color:var(--ok)!important}.no{background:var(--no)!important;color:#fff!important;border-color:var(--no)!important}
+.fb{margin-top:4px;font-weight:600}.nav{display:flex;justify-content:space-between;gap:8px;margin-top:8px}
+.wb{border:2px solid var(--ok);border-radius:30px;padding:6px 12px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:8px}
+.sc{font-size:44px;font-weight:700;text-align:center;color:var(--pr)}
+</style></head><body><div id="w"></div>
+<script>
+const $=s=>document.querySelector(s);
+let N='',i=-1,R={};
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+const A=t=>`<button class="s" title="Listen" data-t="${t.replace(/"/g,'&quot;')}" onclick="say(this.dataset.t)">🔊</button>`;
+const L=(en,es)=>`<div class="l">${A(en)}<b>${en}</b><span class="es">${es}</span></div>`;
+const V=[["Meeting","🤝","Reunión"],["Webinar","💻","Seminario web"],["Conference","🎤","Conferencia"],["Presentation","📊","Presentación"],["Class","🏫","Clase"],["Training","🏋️","Entrenamiento"],["Party","🎉","Fiesta"],["Dinner","🍽️","Cena"]];
+const VB=[["Attended","I attended a meeting yesterday.","Asistí a una reunión ayer."],["Joined","She joined the webinar late.","Ella se unió tarde al seminario web."],["Visited","He visited his friend on Sunday.","Él visitó a su amigo el domingo."],["Watched","We watched a movie at home.","Vimos una película en casa."],["Streamed","They streamed a live concert.","Transmitieron un concierto en vivo."],["Cooked","I cooked dinner for my family.","Cociné la cena para mi familia."]];
+const JT="Hi! I’m Jenny. I had a busy week. On Monday morning, I attended a meeting at work. It lasted two hours. On Wednesday, I visited my grandparents for lunch. On Thursday afternoon, I watched a presentation about healthy eating. On Friday evening, my mom cooked dinner for everyone in the house. On Saturday, I joined a party at my friend’s house. We had so much fun! On Sunday, I stayed at home and streamed a documentary about space. It was really interesting.";
+const JE="Hola, soy Jenny. Tuve una semana ocupada. El lunes por la mañana asistí a una reunión en el trabajo. Duró dos horas. El miércoles visité a mis abuelos para almorzar. El jueves por la tarde vi una presentación sobre alimentación saludable. El viernes por la noche mi mamá cocinó la cena para todos en casa. El sábado me uní a una fiesta en la casa de mi amigo. ¡Nos divertimos mucho! El domingo me quedé en casa y vi en streaming un documental sobre el espacio. Fue muy interesante.";
+const CT="Last week was busy, but fun. On Monday, I watched a movie with my brother. We laughed a lot and enjoyed the story. On Tuesday, I cleaned my room and chatted with a friend online. I didn’t play any video games because I wanted to rest. On Wednesday, I cooked lunch for my family. I prepared rice and vegetables, and we walked together at the park. On Thursday, I painted a picture and posted it on my social media. My friends liked it! On Friday, I joined a video call with my classmates. We exchanged ideas for a project and talked about our week. On Saturday, I opened my emails and answered some messages. I didn’t visit my friends because I needed time alone. On Sunday, I stayed home and relaxed. I listened to music and watched some funny videos online. It was a great week for me.";
+const CE="La semana pasada fue ocupada, pero divertida. El lunes vi una película con mi hermano. Nos reímos mucho y disfrutamos la historia. El martes limpié mi cuarto y chateé con un amigo en línea. No jugué videojuegos porque quería descansar. El miércoles cociné el almuerzo para mi familia. Preparé arroz y verduras, y caminamos juntos por el parque. El jueves pinté un cuadro y lo publiqué en mis redes sociales. ¡A mis amigos les gustó! El viernes me uní a una videollamada con mis compañeros. Intercambiamos ideas para un proyecto y hablamos de nuestra semana. El sábado abrí mis correos y respondí algunos mensajes. No visité a mis amigos porque necesitaba tiempo a solas. El domingo me quedé en casa y descansé. Escuché música y vi algunos videos graciosos en línea. Fue una gran semana para mí.";
+const TF=["True","False"];
+const P=[
+{t:"Let’s start! / ¡Empecemos!",h:`<div class="c"><div style="font-size:60px;text-align:center">🎤📊👥</div>${L("Look at the photo. Discuss.","Mira la foto. Conversen.")}${L("What is the man doing?","¿Qué está haciendo el hombre?")}${L("Did you ever attend an online or in-person conference?","¿Alguna vez asististe a una conferencia en línea o presencial?")}${L("If you did, what was it about? If you didn’t, are you interested in going to one?","Si asististe, ¿de qué trató? Si no, ¿te interesa ir a una?")}<div class="bx">Unit 3A: <b>My Week Review</b> ${A("Unit three A. My week review.")}<span class="es">Unidad 3A: Repaso de mi semana. Aprenderás actividades semanales y el pasado simple de verbos regulares.</span></div></div>`},
+{t:"Vocabulary: Common weekly activities",h:`<div class="c"><p>${A("Listen and repeat. Common weekly activities.")}<b>Listen and repeat.</b><span class="es">Escucha y repite. Actividades semanales comunes.</span></p><div class="g">${V.map(v=>`<div class="v"><div class="e">${v[1]}</div><button class="s" data-t="${v[0]}" onclick="say(this.dataset.t)">🔊</button><b>${v[0]}</b><span class="es">${v[2]}</span></div>`).join("")}</div></div><div class="c"><h3>Verbs and useful expressions</h3><span class="es">Verbos y expresiones útiles</span>${VB.map(v=>L(v[0]+": "+v[1],v[0].toLowerCase()+" → "+v[2])).join("")}</div>`},
+{t:"Practice 1: Complete the sentences",q:[
+{q:"My brother ___ dinner for the whole family.",es:"Mi hermano ___ la cena para toda la familia.",a:"cooked"},
+{q:"We ___ our grandparents last weekend.",es:"Visitamos a nuestros abuelos el fin de semana pasado.",a:"visited"},
+{q:"I ___ a class on Wednesday.",es:"Asistí a una clase el miércoles.",a:"attended"},
+{q:"They ___ a science documentary last night.",es:"Vieron un documental de ciencia anoche.",a:"watched"},
+{q:"He ___ a music concert online.",es:"Transmitió/vio un concierto en línea.",a:"streamed"}],hint:`<div class="wb"><span>joined</span><span>attended</span><span>visited</span><span>watched</span><span>streamed</span><span>cooked</span></div><span class="es">Usa las palabras del cuadro. Ejemplo: She <u>joined</u> a meeting with her team.</span>`},
+{t:"Practice 2: Match sentence and picture",q:[
+{q:"She attended a conference last weekend.",es:"Ella asistió a una conferencia el fin de semana pasado.",o:["🎤","🍝","⚽"],a:"🎤"},
+{q:"I visited my grandparents on Sunday.",es:"Visité a mis abuelos el domingo.",o:["🎉","👵👴","🧘"],a:"👵👴"},
+{q:"My friend streamed a soccer match on her tablet.",es:"Mi amiga vio un partido de fútbol en su tableta.",o:["⚽📱","🍝","🎤"],a:"⚽📱"},
+{q:"They joined the party after dinner.",es:"Se unieron a la fiesta después de la cena.",o:["🧘💻","🎉","👵👴"],a:"🎉"},
+{q:"We cooked pasta together.",es:"Cocinamos pasta juntos.",o:["🍝","⚽📱","🎤"],a:"🍝"},
+{q:"She watched a video from the training session.",es:"Ella vio un video de la sesión de entrenamiento.",o:["🎉","🧘💻","🍝"],a:"🧘💻"}]},
+{t:"Grammar: Simple past of regular verbs",h:`<div class="c"><div class="bx">${A("We use the simple past of regular verbs to talk about completed actions in the past.")}<b>Usage:</b> We use the Simple Past of Regular Verbs to talk about completed actions in the past.<span class="es">Uso: usamos el pasado simple de verbos regulares para hablar de acciones terminadas en el pasado.</span></div>
+<table class="tb"><tr><th>Type</th><th>Examples</th></tr><tr><td><b>AFFIRMATIVE</b><span class="es">Afirmativo</span></td><td>${[["I watched a movie last night.","Vi una película anoche."],["She lived in Spain.","Ella vivió en España."],["We chatted on WhatsApp.","Chateamos por WhatsApp."],["He studied for the exam.","Él estudió para el examen."]].map(x=>L(...x)).join("")}</td></tr><tr><td><b>NEGATIVE</b><span class="es">Negativo</span></td><td>${[["We didn’t join the webinar.","No nos unimos al seminario web."],["They didn’t play any game.","No jugaron ningún juego."],["I didn’t exercise this morning.","No hice ejercicio esta mañana."],["He didn’t visit me this weekend.","Él no me visitó este fin de semana."]].map(x=>L(...x)).join("")}</td></tr></table></div>
+<div class="c"><h2>Remember! <span class="es" style="display:inline">¡Recuerda!</span></h2>${[["Just add -ed: watch → watched.","Solo agrega -ed."],["Ends in -e: add -d only: live → lived.","Si termina en -e, solo agrega -d."],["CVC (consonant-vowel-consonant): double the last consonant + -ed: chat → chatted.","Consonante-vocal-consonante: duplica la última consonante y agrega -ed."],["Ends in consonant + y: change y to i + -ed: study → studied.","Consonante + y: cambia la y por i y agrega -ed."],["In negative sentences, use only the base form of the verb: didn’t join.","En negativas usa solo el verbo base: didn’t join (no didn’t joined)."]].map(x=>L(...x)).join("")}</div>`},
+{t:"Grammar 1: Past form of the verb",q:[
+{q:"My niece ___ (dance) at the party last night.",es:"Mi sobrina bailó en la fiesta anoche.",a:"danced"},
+{q:"Jake ___ (drop) his phone during the video call.",es:"Jake dejó caer su teléfono durante la videollamada.",a:"dropped"},
+{q:"Lisa and I ___ (cry) at the end of the movie.",es:"Lisa y yo lloramos al final de la película.",a:"cried"},
+{q:"My friend ___ (stop) by the store after work.",es:"Mi amigo pasó por la tienda después del trabajo.",a:"stopped"},
+{q:"My students ___ (enjoy) the online class.",es:"Mis estudiantes disfrutaron la clase en línea.",a:"enjoyed"},
+{q:"We ___ (plan) a surprise birthday party for Jane.",es:"Planeamos una fiesta sorpresa para Jane.",a:"planned"}]},
+{t:"Grammar 2: Rewrite in the negative form",q:[
+{q:"I attended the training session.",es:"Escribe la oración completa en negativo.",a:"I didn't attend the training session.",w:1},
+{q:"Emma cooked dinner last night.",es:"Escribe la oración completa en negativo.",a:"Emma didn't cook dinner last night.",w:1},
+{q:"The students listened to the presentation.",es:"Escribe la oración completa en negativo.",a:"The students didn't listen to the presentation.",w:1},
+{q:"I visited my grandparents this weekend.",es:"Escribe la oración completa en negativo.",a:"I didn't visit my grandparents this weekend.",w:1}]},
+{t:"Grammar 3: Find the mistake",q:[
+{q:"We didn’t visited the museum last weekend.",es:"Elige la oración correcta.",o:["We didn’t visit the museum last weekend.","We not visited the museum last weekend.","We didn’t visits the museum last weekend."],a:"We didn’t visit the museum last weekend."},
+{q:"I cleanned my room because I was free.",es:"Elige la oración correcta.",o:["I cleaned my room because I was free.","I cleanned my room because I were free.","I clean my room because I was free."],a:"I cleaned my room because I was free."},
+{q:"I chated with my cousin for an hour.",es:"Elige la oración correcta.",o:["I chated with my cousin for an hour.","I chatted with my cousin for an hour.","I chating with my cousin for an hour."],a:"I chatted with my cousin for an hour."}]},
+{t:"Time to Listen",h:`<div class="c"><p><b>Discuss in your groups.</b><span class="es">Conversen en grupos.</span></p>${[["What did you do last week?","¿Qué hiciste la semana pasada?"],["Did you attend any events (a party, meeting, or training)?","¿Asististe a algún evento (fiesta, reunión o capacitación)?"],["What is the last thing you streamed online (a concert, video, class)?","¿Qué fue lo último que viste en línea (concierto, video, clase)?"]].map(x=>L(...x)).join("")}</div><div class="c"><h3>Audio: Jenny’s week</h3><button class="p" onclick="say(JT)">🔊 Play the audio</button> <button onclick="$('#tr').hidden=!$('#tr').hidden">Show / hide text</button><div id="tr" hidden><p>${JT}</p><span class="es">${JE}</span></div></div>`},
+{t:"Listening: Circle the correct answers",q:[
+{q:"What did Jenny do on Monday morning?",es:"¿Qué hizo Jenny el lunes por la mañana?",o:["Joined a party","Attended a meeting","Streamed a movie"],a:"Attended a meeting"},
+{q:"Who did Jenny visit on Wednesday?",es:"¿A quién visitó Jenny el miércoles?",o:["Grandparents","Coworkers","Classmates"],a:"Grandparents"},
+{q:"What did Jenny watch on Thursday afternoon?",es:"¿Qué vio Jenny el jueves por la tarde?",o:["A movie","A presentation","A cooking show"],a:"A presentation"},
+{q:"What did Jenny do on Saturday?",es:"¿Qué hizo Jenny el sábado?",o:["Cooked dinner","Stayed at home","Joined a party"],a:"Joined a party"},
+{q:"What happened on Sunday evening?",es:"¿Qué pasó el domingo por la noche?",o:["Jenny visited her friend","Jenny cleaned her house","Jenny streamed a documentary"],a:"Jenny streamed a documentary"}],aud:JT},
+{t:"Time to Talk",h:`<div class="c"><h3>1. What did they do last week?</h3><span class="es">¿Qué hicieron la semana pasada?</span><div class="g" style="margin:8px 0">${[["🍿","watch a movie / stream a documentary","ver una película / ver un documental"],["🍳","cook dinner / attend a party","cocinar la cena / asistir a una fiesta"],["💻","join a webinar / listen to music","unirse a un seminario web / escuchar música"],["🎮","play games / play sports","jugar videojuegos / hacer deportes"]].map(v=>`<div class="v"><div class="e">${v[0]}</div>${A(v[1])}<b>${v[1]}</b><span class="es">${v[2]}</span></div>`).join("")}</div><div class="bx">${L("Example: Last week, she watched a movie. She didn’t stream a documentary.","Ejemplo: La semana pasada, ella vio una película. No vio un documental.")}</div></div>
+<div class="c"><h3>2. Work in pairs. Example dialogue</h3><span class="es">Trabajen en parejas. Diálogo de ejemplo.</span>${[["A: What did you do last week?","A: ¿Qué hiciste la semana pasada?"],["B: Last week, I cooked and relaxed. I didn’t join a webinar or attend a meeting. How about you?","B: La semana pasada cociné y descansé. No me uní a un seminario web ni asistí a una reunión. ¿Y tú?"],["A: I attended an online workshop the whole week. I didn’t join my online class.","A: Asistí a un taller en línea toda la semana. No me uní a mi clase en línea."],["B: Interesting!","B: ¡Interesante!"]].map(x=>L(...x)).join("")}</div>
+<div class="c"><h3>3. Share your partner’s answers</h3>${L("Last week, Luisa attended an online workshop. She didn’t join her online class.","La semana pasada, Luisa asistió a un taller en línea. No se unió a su clase en línea.")}<h3>Your turn! / ¡Tu turno!</h3><span class="es">Escribe 3 oraciones sobre tu semana pasada con attended, joined, visited, watched, cooked o streamed. Compártelas con tu compañero.</span><textarea rows="4" placeholder="I visited my cousin and we watched a movie..."></textarea></div>`},
+{t:"Talk Practice",q:[
+{q:"Last week, she ___ (watch) a movie.",es:"La semana pasada, ella vio una película.",a:"watched"},
+{q:"She ___ stream a documentary.",es:"Ella no vio un documental. (negativo)",a:"didn't"},
+{q:"A: What ___ you do last week?",es:"A: ¿Qué hiciste la semana pasada?",a:"did"},
+{q:"B: I ___ (cook) and relaxed.",es:"B: Cociné y descansé.",a:"cooked"}]},
+{t:"Time to Read: Carlos’s week",h:`<div class="c"><h3>Carlos’s Week – A Busy and Fun Week</h3><p><button class="p" onclick="say(CT)">🔊 Listen and read</button></p><p>${CT}</p><span class="es">${CE}</span></div>`},
+{t:"Reading 1: True or False",q:[
+{q:"Carlos watched a movie with his sister on Monday.",es:"Carlos vio una película con su hermana el lunes.",o:TF,a:"False"},
+{q:"He played video games on Tuesday evening.",es:"Jugó videojuegos el martes por la noche.",o:TF,a:"False"},
+{q:"On Wednesday, he cooked lunch and walked with his family.",es:"El miércoles cocinó el almuerzo y caminó con su familia.",o:TF,a:"True"},
+{q:"He painted a picture and posted it on Saturday.",es:"Pintó un cuadro y lo publicó el sábado.",o:TF,a:"False"},
+{q:"Carlos joined a video call on Friday.",es:"Carlos se unió a una videollamada el viernes.",o:TF,a:"True"},
+{q:"He visited a friend on Sunday.",es:"Visitó a un amigo el domingo.",o:TF,a:"False"}]},
+{t:"Reading 2: Match the activity",q:(()=>{const o=["I used a broom on the floors.","I shared something on my favorite app.","I typed and sent short messages online.","I checked my inbox and read messages."];return[
+["Clean my apartment","Limpiar mi apartamento",0],["Posted on social media","Publiqué en redes sociales",1],["Chatted with a friend","Chateé con un amigo",2],["Opened my emails","Abrí mis correos",3]].map(x=>({q:x[0],es:x[1],o:o,a:o[x[2]]}))})()},
+{t:"Time to Read: Talk about your week",h:`<div class="c">${[["What did you do last week that you enjoyed?","¿Qué hiciste la semana pasada que disfrutaste?"],["What did you do last week that you did not enjoy?","¿Qué hiciste la semana pasada que no disfrutaste?"],["What didn’t you do last week that you usually do?","¿Qué no hiciste la semana pasada que normalmente haces?"],["Last week, I watched a new series and cooked pizza. I didn’t join my English class because I was busy with work.","La semana pasada vi una serie nueva y cociné pizza. No me uní a mi clase de inglés porque estaba ocupado con el trabajo."]].map(x=>L(...x)).join("")}<textarea rows="4" placeholder="Write your answers here... / Escribe tus respuestas aquí..."></textarea></div>`}
+];
+const nm=s=>s.toLowerCase().replace(/[’']/g,"'").replace(/\s+/g,' ').trim().replace(/\.$/,'');
+const $a=$("#w");
+function Q(x,k){const r=R[i]&&R[i][k];let b=`<div class="q"><b>${k+1}. ${x.q}</b>${x.w||x.o?'':''}<span class="es">${x.es}</span>`;
+if(x.o)b+=`<div class="o">${x.o.map((o,j)=>`<button id="b${k}_${j}" onclick="pk(${k},${j})">${o}</button>`).join("")}</div>`;
+else b+=`<div class="o"><input class="f" id="i${k}" ${x.w?'style="width:100%"':''} placeholder="..." onkeydown="if(event.key=='Enter')ck(${k})"><button onclick="ck(${k})">Check</button></div>`;
+return b+`<div class="fb" id="f${k}"></div></div>`}
+function fin(k,ok){R[i]=R[i]||{};if(R[i][k]!==undefined)return false;R[i][k]=ok;return true}
+function pk(k,j){const x=P[i].q[k];const ok=x.o[j]===x.a;if(!fin(k,ok))return;x.o.forEach((o,m)=>{const e=$("#b"+k+"_"+m);e.disabled=true;if(o===x.a)e.classList.add("ok");else if(m===j)e.classList.add("no")});$("#f"+k).textContent=ok?"✅ Correct! / ¡Correcto!":"❌ Correct answer: "+x.a}
+function ck(k){const x=P[i].q[k],e=$("#i"+k);if(R[i]&&R[i][k]!==undefined)return;const ok=nm(e.value)==nm(x.a);fin(k,ok);e.disabled=true;e.classList.add(ok?"ok":"no");$("#f"+k).textContent=ok?"✅ Correct! / ¡Correcto!":"❌ Correct answer: "+x.a.replace(/'/g,"’")}
+function go(d){i+=d;show();scrollTo(0,0)}
+function show(){let h=`<div class="bar"><div style="width:${Math.max(0,i)/P.length*100}%"></div></div>`;
+if(i<0){h+=`<div class="c" style="text-align:center"><div style="font-size:56px">📅🗣️</div><h1>Unit 3A: My Week Review</h1><span class="es">Repaso de mi semana</span><p>${A("Hello! What is your name?")}<b>Hello! What’s your name?</b><span class="es">¡Hola! ¿Cómo te llamas?</span></p><input id="nm" placeholder="Your name / Tu nombre" style="max-width:300px;text-align:center" onkeydown="if(event.key=='Enter')st()"><p><button class="p" onclick="st()">Start / Empezar</button></p></div>`}
+else if(i>=P.length){let r=0,t=0,rows="";P.forEach((p,n)=>{if(p.q){const d=R[n]||{};const c=Object.values(d).filter(v=>v).length;r+=c;t+=p.q.length;rows+=`<tr><td>${p.t}</td><td>${c}/${p.q.length}</td></tr>`}});const pc=t?Math.round(r/t*100):0;
+const m=pc>=85?["🏆","Excellent work! / ¡Excelente trabajo!"]:pc>=60?["👍","Good job! Keep practicing. / ¡Buen trabajo! Sigue practicando."]:["💪","Nice try! Review the unit and try again. / ¡Buen intento! Repasa la unidad e inténtalo de nuevo."];
+h+=`<div class="c"><div class="sc">${m[0]} ${pc}%</div><h2 style="text-align:center">¿Qué tal vamos, ${N}?</h2><p style="text-align:center"><b>${m[1]}</b></p><p style="text-align:center">${r} / ${t}</p><table class="tb">${rows}</table><div class="nav"><button onclick="R={};i=0;show()">Try again / Repetir</button><button class="p" onclick="say('Great job, ${N}! See you in the next unit.')">🔊</button></div></div>`}
+else{const p=P[i];h+=`<div class="c"><h2>${p.t}</h2>${p.hint||""}${p.aud?`<p><button class="p" onclick="say(JT)">🔊 Play Jenny’s audio</button></p>`:""}</div>`;
+if(p.h)h=h.replace(/<div class="c"><h2>.*?<\/h2><\/div>$/,"")+`<h2 style="margin:6px 4px">${i==0?"Hi, "+N+"! 👋":p.t}</h2>`+p.h;
+if(p.q)h+=`<div class="c">${p.q.map((x,k)=>Q(x,k)).join("")}</div>`;
+h+=`<div class="nav"><button onclick="go(-1)" ${i==0?"disabled":""}>← Back</button><button class="p" onclick="go(1)">${i==P.length-1?"Finish / Terminar":"Next / Siguiente"} →</button></div>`}
+$a.innerHTML=h}
+function st(){N=($("#nm").value||"").trim();if(!N){$("#nm").focus();return}i=0;show()}
+show();
+</script></body></html>
